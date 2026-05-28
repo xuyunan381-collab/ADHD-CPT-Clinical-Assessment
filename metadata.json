@@ -1,0 +1,6 @@
+{
+  "name": "ADHD Clinical Platform",
+  "description": "Professional clinic-grade ADHD assessment and management platform featuring ASRS, WURS, SNAP-IV, and executive function scales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
